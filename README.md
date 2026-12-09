@@ -20,10 +20,28 @@ travel platform for the Middle East, across web, backend and mobile.
 
 ## Projects
 
-- **[Paisa](https://github.com/PrasadBandaru473/paisa-expense-tracker)**: an expense tracker that installs
-  to your phone. Spending, loans, dues and savings goals, with sync across devices. React, Vite, Supabase.
-- **[FlyCompare](https://github.com/PrasadBandaru473/flycompare)**: live flight price comparison across
-  travel sites, in an iOS app. Node.js, TypeScript, React, Capacitor, Gemini.
+- **[Paisa](https://github.com/PrasadBandaru473/paisa-expense-tracker)** ([live demo](https://prasadbandaru473.github.io/paisa-expense-tracker/)): an expense tracker
+  that installs to your phone. Spending, loans, dues and savings goals, with sync across devices.
+  React, Vite, Supabase.
+- **[FlyCompare](https://github.com/PrasadBandaru473/flycompare)**: live flight price comparison across travel sites, in an iOS app.
+  Node.js, TypeScript, React, Capacitor, Gemini.
+- **[Trello clone](https://github.com/PrasadBandaru473/trello-react-prasad)** ([live demo](https://prasadbandaru473.github.io/trello-react-prasad/)): boards, lists,
+  cards and checklists on the Trello REST API. React, TypeScript.
+- **[REST Countries](https://github.com/PrasadBandaru473/react-rest-countries)** ([live demo](https://prasadbandaru473.github.io/react-rest-countries/)): search and
+  filter 250 countries, with a detail page for each. React, React Router.
+
+More live demos:
+[Multi-step form](https://prasadbandaru473.github.io/multi-step-form/) ·
+[Home Shop clone](https://prasadbandaru473.github.io/home-shop-clone/) ·
+[Pricing component](https://prasadbandaru473.github.io/pricing-html-css/) ·
+[2048](https://prasadbandaru473.github.io/2048_Game/) ·
+[Match Pairs](https://prasadbandaru473.github.io/react-match-pairs-game/) ·
+[Todo list](https://prasadbandaru473.github.io/react-todo-app/) ·
+[Transfer list](https://prasadbandaru473.github.io/react-transfer-list/) ·
+[Stopwatch](https://prasadbandaru473.github.io/react-stopwatch/) ·
+[Digital clock](https://prasadbandaru473.github.io/react-digital-clock/) ·
+[Rock Paper Scissors](https://prasadbandaru473.github.io/RockPaperScissorsGame/) ·
+[Age calculator](https://prasadbandaru473.github.io/AgeCalculator/)
 
 ## Contact
 
