@@ -29,6 +29,9 @@ travel platform for the Middle East, across web, backend and mobile.
   cards and checklists on the Trello REST API. React, TypeScript.
 - **[REST Countries](https://github.com/PrasadBandaru473/react-rest-countries)** ([live demo](https://prasadbandaru473.github.io/react-rest-countries/)): search and
   filter 250 countries, with a detail page for each. React, React Router.
+- **[Todoist API](https://github.com/PrasadBandaru473/todoist)**: a REST API for a Todoist-style task manager,
+  with JWT auth, admin and user roles, request validation and migrations. Node.js, Express, PostgreSQL,
+  Sequelize, Docker.
 
 More live demos:
 [Multi-step form](https://prasadbandaru473.github.io/multi-step-form/) ·
